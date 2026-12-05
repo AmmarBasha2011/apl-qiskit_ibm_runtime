@@ -1,0 +1,20 @@
+{
+  "name": "qiskit_ibm_runtime",
+  "package": "qiskit-ibm-runtime",
+  "version": "1.0.0",
+  "title": "مكتبة qiskit_ibm_runtime — مكتبة qiskit_ibm_runtime للغة APL للغة APL",
+  "description": "مكتبة qiskit_ibm_runtime للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_ibm_runtime.",
+  "entry": "qiskit_ibm_runtime_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qiskit-ibm-runtime"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qiskit_ibm_runtime"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_ibm_runtime"
+}
